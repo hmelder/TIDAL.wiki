@@ -43,4 +43,18 @@
 ##### Mixes
 * [Get Mixes Items]()
 ##### User
-
+* [Get User]()
+* [Get User Clients]()
+* [Get User Favorite Ids]()
+* [Get User Favorite Albums]()
+* [Get User Favorite Artists]()
+* [Get User Playlists & Favorite Playlists]()
+* [Get User Favorite Tracks]()
+* [Get User Favorite Videos]()
+* [Get User Favorite Playlists]()
+* [Get User Offline Albums]()
+* [Get User Offline Playlists]()
+* [Delete User Offline All]()
+* [Delete User Favorite Album]()
+* [Delete User Favorite Album]()
+* [Delete User Favorite Album]()
