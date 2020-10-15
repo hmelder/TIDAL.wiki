@@ -4,7 +4,7 @@
 ##### Method
 ```GET```
 ##### Url
-```https://api.tidal.com/v1/playlists/854e65fb-857a-4db3-9108-4be406e8ea3d?countryCode=DE```
+```https://api.tidal.com/v1/playlists/{uuid}?countryCode={country}```
 ##### Header
 ```authorization: Bearer {access_token}``` or\
 ```x-tidal-token: {client_id}``` (No Authentication Needed)
