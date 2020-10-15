@@ -2,7 +2,7 @@
 ##### Method
 ```GET```
 ##### Url
-```https://api.tidal.com/v1/tracks/{id}/streamUrl?countryCode={country}&soundQuality=LOSSLESS```
+```https://api.tidal.com/v1/tracks/{id}/streamUrl?countryCode={country}&soundQuality={enum}```
 ##### soundQuality Enums
 ```LOW```(96kbps AAC)\
 ```HIGH```(320kbps AAC)\
