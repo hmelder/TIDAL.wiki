@@ -24,7 +24,7 @@
 * [Replace Playlist Item]()
 * [Rename Playlist]()
 * [Delete Playlist]()
-* [Delete Playlist Item](delete-playlist)
+* [Delete Playlist Item](playlist-delete)
 ##### Tracks
 * [Get Track](track)
 * [Get Track Contributors](track-contributors)
