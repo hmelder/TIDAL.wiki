@@ -2,7 +2,7 @@
 ##### Method
 ```GET```
 ##### Url
-```https://api.tidal.com/v1/artists/3529689/mix?countryCode=DE```
+```https://api.tidal.com/v1/artists/{id}/mix?countryCode={country}```
 ##### Header
 ```authorization: Bearer {access_token}```or\
 ```x-tidal-token: {client_id}``` (No Authentication Needed)
