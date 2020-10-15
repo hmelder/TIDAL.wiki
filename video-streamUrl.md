@@ -2,7 +2,7 @@
 ##### Method
 ```GET```
 ##### Url
-```https://api.tidal.com/v1/videos/{id}/streamUrl?countryCode={country}&videoQuality=HIGH```
+```https://api.tidal.com/v1/videos/{id}/streamUrl?countryCode={country}&videoQuality={enum}```
 ##### videoQuality Enums
 ```AUDIO_ONLY```(96kbps MP4)\
 ```HIGH```(MP4)
