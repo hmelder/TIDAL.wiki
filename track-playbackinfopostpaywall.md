@@ -2,7 +2,7 @@
 ##### Method
 ```GET```
 ##### Url
-```https://api.tidal.com/v1/tracks/{id}/playbackinfopostpaywall?countryCode={country}&audioquality=LOSSLESS&playbackmode=STREAM&assetpresentation=FULL```
+```https://api.tidal.com/v1/tracks/{id}/playbackinfopostpaywall?countryCode={country}&audioquality={enum}&playbackmode={enum}&assetpresentation={enum}```
 ##### audioQuality Enums
 ```LOW```(96kbps AAC)\
 ```HIGH```(320kbps AAC)\
