@@ -2,7 +2,7 @@
 ##### Method
 ```GET```
 ##### Url
-```https://api.tidal.com/v1/playlists/854e65fb-857a-4db3-9108-4be406e8ea3d/items?countryCode=DE&limit=2```
+```https://api.tidal.com/v1/playlists/{uuid}/items?countryCode={country}&limit=2```
 ##### Optional Url Parameter
 ```limit=100``` (Item Limit)\
 ```offset=10``` (Item Offset)
