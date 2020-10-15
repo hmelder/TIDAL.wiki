@@ -2,7 +2,7 @@
 ##### Method
 ```GET```
 ##### Url
-```https://api.tidal.com/v1/tracks/38519997/playbackinfoprepaywall?countryCode=DE&audioquality=LOSSLESS&playbackmode=STREAM&assetpresentation=PREVIEW```
+```https://api.tidal.com/v1/tracks/{id}/playbackinfoprepaywall?countryCode={country}&audioquality=LOSSLESS&playbackmode=STREAM&assetpresentation=PREVIEW```
 ##### audioQuality Enums
 ```LOW```(64kbps 22.05kHz MP3)
 ##### playbackmode Enums
