@@ -1,5 +1,6 @@
 ## TIDALAPI REST Documentation
-#### Endpoints
+* [Authentication](Authentication)
+* [Deprecation](Deprecation)
 * [List of all Endpoints](Endpoints)
 ##### Artists
 * [Get Artist](artist)
