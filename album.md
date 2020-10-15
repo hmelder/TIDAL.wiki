@@ -4,7 +4,7 @@
 ##### Method
 ```GET```
 ##### Url
-```https://api.tidal.com/v1/albums/38519994/?countryCode=DE```
+```https://api.tidal.com/v1/albums/{id}/?countryCode={country}```
 ##### Header
 ```authorization: Bearer {access_token}``` or\
 ```x-tidal-token: {client_id}``` (No Authentication Needed)
