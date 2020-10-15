@@ -5,7 +5,7 @@
 ```https://api.tidal.com/v1/videos/{id}/playbackinfopostpaywall?countryCode={country}&videoquality={enum}&playbackmode={enum}&assetpresentation={enum}```
 ##### videoQuality Enums
 ```AUDIO_ONLY```\
-```HIGH```\
+```HIGH```
 ##### playbackmode Enums
 ```STREAM```\
 ```OFFLINE```
