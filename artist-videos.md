@@ -2,7 +2,7 @@
 ##### Method
 ```GET```
 ##### Url
-```https://api.tidal.com/v1/artists/4764457/videos?countryCode=DE&limit=2```
+```https://api.tidal.com/v1/artists/{id}/videos?countryCode={country}&limit=2```
 ##### Optional Url Parameter
 ```limit=100``` (Item Limit)\
 ```offset=10``` (Item Offset)
