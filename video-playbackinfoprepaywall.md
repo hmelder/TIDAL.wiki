@@ -29,5 +29,5 @@
 
 #### Example Decoded vnd.tidal.bts Manifest
 ``` yaml
-{"mimeType":"audio/mpeg","codecs":"mp3","encryptionType":"NONE","urls":["https://ab-pr-fa.audio.tidal.com/something"]}
+{"mimeType":"video/mp4","codecs":"avc1.42001e,mp4a.40.2","encryptionType":"NONE","urls":["https://vb-pr-fa.video.tidal.com/something"]}
 ```
