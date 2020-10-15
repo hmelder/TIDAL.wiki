@@ -1,5 +1,3 @@
-
-***
 #### Example Request
 ##### Method
 ```GET```
