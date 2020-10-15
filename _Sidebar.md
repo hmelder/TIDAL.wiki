@@ -2,6 +2,7 @@
 * [Authentication](Authentication)
 * [Deprecation](Deprecation)
 * [BaseUrls](BaseUrls)
+* [AuthUrls](AuthUrls)
 * [List of all Endpoints](Endpoints)
 ##### Artists
 * [Get Artist](artist)
