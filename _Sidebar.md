@@ -1,6 +1,6 @@
 ## TIDALAPI REST Documentation
 #### Endpoints
-* [List of Endpoints](Endpoints)
+* [List of all Endpoints](Endpoints)
 ##### Artists
 * [Get Artist]()
 * [Get Artist Bio]()
