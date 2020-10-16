@@ -3,6 +3,7 @@
 * [Deprecation](Deprecation)
 * [BaseUrls](BaseUrls)
 * [AuthUrls](AuthUrls)
+* [API Keys](API-Keys)
 * [List of all Endpoints](Endpoints)
 ##### Artists
 * [Get Artist](artist)
