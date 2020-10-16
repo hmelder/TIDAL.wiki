@@ -9,3 +9,12 @@
 ```token: {client_id}```\
 ```clientUniqueKey: {randomBytes}``` (optional)\
 ```clientVersion: {version}``` (optional)
+
+#### Example Response
+```yaml
+{
+  "userId": xxxxxxxxx,
+  "sessionId": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
+  "countryCode": "DE"
+}
+```
