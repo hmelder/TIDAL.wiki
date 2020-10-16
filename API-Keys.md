@@ -1,3 +1,4 @@
+##### DRM-Free
 * FireTv (MQA-Enabled, Legacy Login Enabled)
   * client_id ```OmDtrzFgyVVL6uW56OnFA2COiabqm```
   * client_secret ```zxen1r3pO0hgtOC7j6twMo9UAqngGrmRiWpV7QC1zJ8=```
