@@ -6,8 +6,6 @@
 ##### Url-Encoded POST Parameter
 ```client_id: {client_id}```\
 ```scope: r_usr+w_usr+w_sub```
-##### Header
-```authorization: Bearer {access_token}```
 #### Example Response
 
 ``` yaml
