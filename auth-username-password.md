@@ -18,3 +18,5 @@
   "countryCode": "DE"
 }
 ```
+
+Session based authentication works with the "sessionId={sessionId}" Url parameter. The authentication header is not necessary.
