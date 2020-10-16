@@ -173,5 +173,7 @@
 
 [```GET username/password```][+]()
 
+[```POST login/username```][+]()
+
 ###### Miscellaneous
 [```GET country```][+]()
