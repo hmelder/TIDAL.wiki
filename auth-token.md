@@ -107,3 +107,55 @@
   }
 }
 ```
+### Get Token With CodeVerifier
+* Use the Response Code from the web-based authorization flow
+##### Method
+```POST```
+##### Url
+```https://auth.tidal.com/v1/oauth2/token```
+##### Url-Encoded POST Parameter
+```client_id: {client_id}```\
+```code: {code}```\
+```redirect_uri: {redirect_uri}```\
+```code_verifier: {code_verifier}```\
+```client_unique_key: {client_unique_key}```\
+```grant_type: authorization_code```\
+```scope: r_usr+w_usr+w_sub```
+##### HTTP Basic Authorization
+```{client_id} : {client_secret}`
+#### Example Response
+
+```yaml
+{
+  "access_token": {access_token},
+  "refresh_token": {refresh_token},
+  "token_type": "Bearer",
+  "expires_in": 604800,
+  "user": {
+    "userId": 012345678,
+    "email": null,
+    "countryCode": "DE",
+    "fullName": null,
+    "firstName": null,
+    "lastName": null,
+    "nickname": null,
+    "username": "test@example.com",
+    "address": null,
+    "city": null,
+    "postalcode": null,
+    "usState": null,
+    "phoneNumber": null,
+    "birthday": null,
+    "gender": null,
+    "imageId": null,
+    "channelId": 0123,
+    "parentId": 0,
+    "acceptedEULA": true,
+    "created": 0000000000000,
+    "updated": 0000000000000,
+    "facebookUid": 0,
+    "appleUid": null,
+    "newUser": false
+  }
+}
+```
