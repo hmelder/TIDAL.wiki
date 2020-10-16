@@ -1,6 +1,6 @@
 ### Get Token From DeviceCode
 * Generate a DeviceCode
-* Pool the auth_server every 2 seconds to check if the DeviceCode is authorized.
+* Poll the auth_server every 2 seconds to check if the DeviceCode is authorized.
 * If the DeviceCode is authorized within 300s / 5m a access_token and a refresh_token will be generated. The access_token lasts 604800s / 7 Days.
 #### Example Request
 ##### Method
