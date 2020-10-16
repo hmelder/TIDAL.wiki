@@ -1,8 +1,8 @@
 #### Example Request
 ##### Method
-```POST```
+```DELETE```
 ##### Url
-```https://api.tidal.com/v1/playlists/{uuid}/recommendations/items?countryCode={country}```
+```https://api.tidal.com/v1/playlists/{uuid}?countryCode={country}```
 ##### Header
 ```authorization: Bearer {access_token}```
 
