@@ -33,13 +33,13 @@
 * [Get Track](track)
 * [Get Track Contributors](track-contributors)
 * [Get Track Mix](track-mix)
-* [Get Track StreamUrl](track-streamUrl)
+* [Get Track StreamUrl](track-streamUrl) (not recommended)
 * [Get Track PlaybackInfoPostPaywall](track-playbackinfopostpaywall)
 * [Get Track PlaybackInfoPrePaywall](track-playbackinfoprepaywall)
 ##### Videos
 * [Get Video](video)
 * [Get Video Contributors](video-contributors)
-* [Get Video StreamUrl](video-streamUrl)
+* [Get Video StreamUrl](video-streamUrl) (not recommended)
 * [Get Video PlaybackInfoPostPaywall](video-playbackinfopostpaywall)
 * [Get Video PlaybackInfoPrePaywall](video-playbackinfoprepaywall)
 ##### Mixes
