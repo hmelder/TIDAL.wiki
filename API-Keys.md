@@ -3,10 +3,10 @@
   * client_id ```OmDtrzFgyVVL6uW56OnFA2COiabqm```
   * client_secret ```zxen1r3pO0hgtOC7j6twMo9UAqngGrmRiWpV7QC1zJ8=```
 
-* AndroidTv (MQA-Enabled)
-  * client_id ```8SEZWa4J1NVC5U5Y```
-  * client_secret ```owUYDkxddz+9FpvGX24DlxECNtFEMBxipU0lBfrbq60=```
-  * internal_id ```2326``
+* FireTv (MQA-Enabled)
+  * client_id ```i1QAb9aZLyPUZE5c```
+  * client_secret ```b5F2dBPMtM1N/qy3j5MKDqqTT4Fs2vgaohJOkNCc9zU=```
+  * internal_id ```2327```
 
 * FireTv (MQA-Disabled, Dolby-Enabled)
   * client_id ```aR7gUaTK1ihpXOEP```
