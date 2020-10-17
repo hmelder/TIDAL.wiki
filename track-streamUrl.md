@@ -1,4 +1,5 @@
 #### Example Request
+* If you get the "Asset not ready for playback" response but the content is streamReady use the playbackinfopostpaywall endpoint.
 ##### Method
 ```GET```
 ##### Url
