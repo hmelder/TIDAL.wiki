@@ -12,6 +12,9 @@ Authorization across the TIDAL API:\
 Header: \
 ```authorization: Bearer {access_token}```
 
+##### Web Flow
+TIDALs Web Flow is reCaptcha v3 secured. Implementing reCaptcha v3 outside the web-browser is nearly impossible.
+
 ##### Legacy Username&Password
 1. [Login](https://github.com/openTIDAL/docTIDAL/wiki/auth-username-password)
 2. (Optional oAuth2 Migration) [Get the user_auth_token](https://github.com/openTIDAL/docTIDAL/wiki/loginToken) (You can used the previously received sessionId for authorization) and [exchange](https://github.com/openTIDAL/docTIDAL/wiki/auth-token#exchange-user-authenticationtoken-with-token) it with an access_token and refresh_token
