@@ -133,7 +133,7 @@
 
 [```POST users/{userId}/subscription/updateWithAmazon```][+](404)
 
-[```POST users/{userId}/image```][+]()
+[```POST users/{userId}/image```][+](user-image-update)
 ###### Pages
 [```GET pages/home```][+](page-home)
 
@@ -145,17 +145,17 @@
 
 [```GET pages/my_collection_my_mixes```][+](page-mymix)
 ###### Search
-[```GET search/albums```][+]()
+[```GET search/albums```][+](search-albums)
 
-[```GET search/artists```][+]()
+[```GET search/artists```][+](search-artists)
 
-[```GET search/playlists```][+]()
+[```GET search/playlists```][+](search-playlists)
 
-[```GET search```][+]()
+[```GET search```][+](search)
 
-[```GET search/tracks```][+]()
+[```GET search/tracks```][+](search-tracks)
 
-[```GET search/videos```][+]()
+[```GET search/videos```][+](search-videos)
 ###### Widevine
 
 [```POST drm/licenses/widevine```][+]()
@@ -168,8 +168,6 @@
 [```POST oauth2/device_authorization```][+]()
 
 [```GET users/{userId}/loginToken```][+]()
-
-[```GET username/password```][+]()
 
 [```POST login/username```][+]()
 
