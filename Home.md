@@ -1,1 +1,1 @@
-Welcome to the docTIDAL wiki!
+Welcome to the TIDAL Documentation! All Endpoints are listed and (nearly all) documented. Take a look at the Sidebar.
