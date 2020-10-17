@@ -15,63 +15,63 @@
 [```GET artists/{id}/albums```][+](artist-albums)
 ###### Albums
 
-[```GET albums/{id}```][+]()
+[```GET albums/{id}```][+](album)
 
-[```GET albums/{id}/credits```][+]()
+[```GET albums/{id}/credits```][+](album-credits)
 
-[```GET albums/{id}/items```][+]()
+[```GET albums/{id}/items```][+](album-items)
 
-[```GET albums/{id}/items/credits```][+]()
+[```GET albums/{id}/items/credits```][+](album-items-credits)
 
-[```GET albums/{id}/review```][+]()
+[```GET albums/{id}/review```][+](album-review)
 ###### Playlists
 
-[```POST playlists/{uuid}/items```][+]()
+[```POST playlists/{uuid}/items```][+](playlist-add-item)
 
-[```DELETE playlists/{uuid}```][+]()
+[```DELETE playlists/{uuid}```][+](playlist-delete)
 
-[```DELETE playlists/{uuid}/items/{indices}```][+]()
+[```DELETE playlists/{uuid}/items/{indices}```][+](playlist-delete-item)
 
-[```GET playlists/{uuid}```][+]()
+[```GET playlists/{uuid}```][+](playlist)
 
-[```GET playlists/{uuid}/items```][+]()
+[```GET playlists/{uuid}/items```][+](playlist-items)
 
-[```GET playlists/{uuid}/recommendations/items```][+]()
+[```GET playlists/{uuid}/recommendations/items```][+](playlist-recommendations-items)
 
-[```POST playlists/{uuid}/items/{indices}```][+]()
+[```POST playlists/{uuid}/items/{indices}```][+](playlist-add-item)
 
-[```POST playlists/{uuid}/items/{index}/replace```][+]()
+[```POST playlists/{uuid}/items/{index}/replace```][+](404)
 
-[```POST playlists/{uuid}```][+]()
+[```POST playlists/{uuid}```][+](playlist-rename)
 ###### Tracks
 
-[```GET tracks/{id}/contributors```][+]()
+[```GET tracks/{id}/contributors```][+](track-contributors)
 
-[```GET tracks/{id}/mix```][+]()
+[```GET tracks/{id}/mix```][+](track-mix)
 
-[```GET tracks/{id}/streamUrl```][+]()
+[```GET tracks/{id}/streamUrl```][+](track-streamUrl)
 
-[```GET tracks/{id}/playbackinfopostpaywall```][+]()
+[```GET tracks/{id}/playbackinfopostpaywall```][+](track-playbackinfopostpaywall)
 
-[```GET tracks/{id}/playbackinfoprepaywall```][+]()
+[```GET tracks/{id}/playbackinfoprepaywall```][+](track-playbackinfoprepaywall)
 
-[```GET tracks/{id}```][+]()
+[```GET tracks/{id}```][+](track)
 ###### Videos
 
-[```GET videos/{id}/contributors```][+]()
+[```GET videos/{id}/contributors```][+](video-contributors)
 
-[```GET videos/{id}/streamUrl```][+]()
+[```GET videos/{id}/streamUrl```][+](video-streamUrl)
 
-[```GET videos/{id}/playbackinfopostpaywall```][+]()
+[```GET videos/{id}/playbackinfopostpaywall```][+](video-playbackinfopostpaywall)
 
-[```GET videos/{id}/playbackinfoprepaywall```][+]()
+[```GET videos/{id}/playbackinfoprepaywall```][+](video-playbackinfoprepaywall)
 
-[```GET videos/{id}```][+]()
+[```GET videos/{id}```][+](video)
 ###### Mixes
 
-[```GET mixes/{mixId}/items```][+]()
+[```GET mixes/{mixId}/items```][+](mix-items)
 ###### User
-[```POST users/{userId}/facebook```][+]()
+[```POST users/{userId}/facebook```][+](404)
 
 [```POST users/{userId}/favorites/albums```][+]()
 
@@ -89,7 +89,7 @@
 
 [```POST users/{userId}/playlists```][+]()
 
-[```GET users/facebook/acceptedEULA```][+]()
+[```GET users/facebook/acceptedEULA```][+](404)
 
 [```GET users/{userId}/clients```][+]()
 
@@ -107,7 +107,7 @@
 
 [```GET users/{userId}/favorites/videos```][+]()
 
-[```GET users/{userId}/handovertoken```][+]()
+[```GET users/{userId}/handovertoken```][+](404)
 
 [```GET users/{userId}/clients/{clientId}/offline/albums```][+]()
 
@@ -115,7 +115,7 @@
 
 [```DELETE users/{userId}/clients/{clientId}/offline/all```][+]()
 
-[```DELETE users/{userId}/facebook```][+]()
+[```DELETE users/{userId}/facebook```][+](404)
 
 [```DELETE users/{userId}/favorites/albums/{albumId}```][+]()
 
@@ -127,25 +127,23 @@
 
 [```DELETE users/{userId}/favorites/videos/{videoId}```][+]()
 
-[```DELETE playlist/{uuid}```][+]()
-
 [```DELETE users/{userId}/clients/{clientId}/offline/albums/{albumId}```][+]()
 
 [```DELETE users/{userId}/clients/{clientId}/offline/playlists/{playlistUuid}```][+]()
 
-[```POST users/{userId}/subscription/updateWithAmazon```][+]()
+[```POST users/{userId}/subscription/updateWithAmazon```][+](404)
 
 [```POST users/{userId}/image```][+]()
 ###### Pages
-[```GET pages/home```][+]()
+[```GET pages/home```][+](page-home)
 
-[```GET pages/explore```][+]()
+[```GET pages/explore```][+](page-explore)
 
-[```GET pages/videos```][+]()
+[```GET pages/videos```][+](page-videos)
 
-[```GET pages/mix```][+]()
+[```GET pages/mix```][+](page-mix)
 
-[```GET pages/my_collection_my_mixes```][+]()
+[```GET pages/my_collection_my_mixes```][+](page-mymix)
 ###### Search
 [```GET search/albums```][+]()
 
