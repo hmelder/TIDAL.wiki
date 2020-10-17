@@ -165,6 +165,8 @@
 ###### Authentication
 [```POST oauth2/token```][+]()
 
+[```GET authorize```][+]()
+
 [```POST oauth2/device_authorization```][+]()
 
 [```GET users/{userId}/loginToken```][+](loginToken)
