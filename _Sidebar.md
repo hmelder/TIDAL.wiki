@@ -85,5 +85,5 @@
 ##### Authentication
 * [Post oAuth Token](auth-token)
 * [Post oAuth Device Authorization](auth-device_authorization)
-* [Login Username & Password (Deprecated)](auth-username-password)
+* [Login Username & Password](auth-username-password) (Deprecated)
 * [Get User Auth Token](loginToken) (SessionId Migration)
