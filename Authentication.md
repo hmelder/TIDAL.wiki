@@ -8,18 +8,18 @@ TIDAL has also implemented a DeviceFlow for devices with limited input (like TVs
 2. Wait for the user to authenticate via link.tidal.com
 3. [Exchange](https://github.com/openTIDAL/docTIDAL/wiki/auth-token) the DeviceCode with an access_token and a refresh_token
 
-Authorization across the TIDAL API:
-Header: 
+Authorization across the TIDAL API:\
+Header: \
 ```authorization: Bearer {access_token}```
 
 ##### Legacy Username&Password
 1. [Login](https://github.com/openTIDAL/docTIDAL/wiki/auth-username-password)
 2. (Optional oAuth2 Migration) [Get the user_auth_token](https://github.com/openTIDAL/docTIDAL/wiki/loginToken) (You can used the previously received sessionId for authorization) and [exchange](https://github.com/openTIDAL/docTIDAL/wiki/auth-token#exchange-user-authenticationtoken-with-token) it with an access_token and refresh_token
 
-Authorization across the TIDAL API with sessionId:
-Url Parameter: 
+Authorization across the TIDAL API with sessionId:\
+Url Parameter: \
 ```sessionId={sessionId}```
 
-Authorization across the TIDAL API after Migration:
-Header: 
+Authorization across the TIDAL API after Migration:\
+Header: \
 ```authorization: Bearer {access_token}```
