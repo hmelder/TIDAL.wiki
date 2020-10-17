@@ -5,7 +5,17 @@
 ```https://api.tidal.com/v1/users/{id}/favorites/albums?countryCode={country}```
 ##### Optional Url Parameter
 ```limit=100``` (Item Limit)\
-```offset=10``` (Item Offset)
+```offset=10``` (Item Offset)\
+```order={enum}```\
+```orderDirection={enum}```
+##### Order Enums
+```DATE```\
+```NAME```\
+```ARTIST```\
+```RELEASE_DATE```
+##### OrderDirection Enums
+```ASC```\
+```DESC```
 ##### Header
 ```authorization: Bearer {access_token}```
 #### Example Response
