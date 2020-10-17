@@ -118,7 +118,7 @@
 ```code: {code}```\
 ```redirect_uri: {redirect_uri}```\
 ```code_verifier: {code_verifier}```\
-```client_unique_key: {client_unique_key}```\
+```client_unique_key: {client_unique_key}``` (optional)\
 ```grant_type: authorization_code```\
 ```scope: r_usr+w_usr+w_sub```
 ##### HTTP Basic Authorization
@@ -168,8 +168,8 @@
 ##### Url-Encoded POST Parameter
 ```client_id: {client_id}```\
 ```user_auth_token: {user_auth_token}```\
-```client_version: {client_version}```\
-```client_unique_key: {client_unique_key}```\
+```client_version: {client_version}``` (optional)\
+```client_unique_key: {client_unique_key}``` (optional)\
 ```grant_type: user_auth_token```\
 ```scope: r_usr+w_usr+w_sub```
 ##### HTTP Basic Authorization
