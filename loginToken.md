@@ -8,7 +8,7 @@
 ##### Url
 ```https://api.tidal.com/v1/users/{userId}/loginToken?countryCode={country}```
 ##### Header
-```authorization: Bearer {access_token}```
+```authorization: Bearer {access_token}``` (Only if no sessionId Parameter is set)
 #### Example Response
 ```yaml
 {
