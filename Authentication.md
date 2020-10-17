@@ -12,7 +12,7 @@ Authorization across the TIDAL API:\
 Header: \
 ```authorization: Bearer {access_token}```
 
-##### Web Flow
+##### WebFlow
 TIDALs Web Flow is reCaptcha v3 secured. Implementing reCaptcha v3 outside the web-browser is nearly impossible.
 
 ##### Legacy Username&Password
