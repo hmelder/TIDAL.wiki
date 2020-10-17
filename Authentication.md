@@ -10,4 +10,4 @@ TIDAL has also implemented a DeviceFlow for devices with limited input (like TVs
 
 ##### Legacy Username&Password
 1. [Login](https://github.com/openTIDAL/docTIDAL/wiki/auth-username-password)
-2. (Optional) [Get the user_auth_token](https://github.com/openTIDAL/docTIDAL/wiki/loginToken) (You can used the previously received sessionId for authorization) and [exchange](https://github.com/openTIDAL/docTIDAL/wiki/auth-token#exchange-user-authenticationtoken-with-token) it with an access_token and refresh_token
+2. (Optional oAuth2 Migration) [Get the user_auth_token](https://github.com/openTIDAL/docTIDAL/wiki/loginToken) (You can used the previously received sessionId for authorization) and [exchange](https://github.com/openTIDAL/docTIDAL/wiki/auth-token#exchange-user-authenticationtoken-with-token) it with an access_token and refresh_token
