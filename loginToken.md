@@ -1,6 +1,7 @@
 ### Get User Auth-Token
 * You can exchange the user_auth_token with an access_token and a refresh_token
 * Available after login
+* Use the sessionId={sessionId} Url Parameter for session based authorization
 #### Example Request
 ##### Method
 ```GET```
