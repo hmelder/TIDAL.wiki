@@ -1,4 +1,5 @@
 #### Example Request
+* To prevent corruption you need to extract the eTag Value from the Get Playlist Header
 ##### Method
 ```DELETE```
 ##### Url
