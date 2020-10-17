@@ -25,12 +25,12 @@
   "assetPresentation": "FULL",
   "videoQuality": "HIGH",
   "manifestMimeType": "application/vnd.tidal.emu",
-  "manifest": "Base64 Encoded XML"
+  "manifest": "Base64 Encoded"
 }
 ```
 #### Definition
  + manifestMimeType: application/vnd.tidal.bts (DIRECT STREAM)
- + manifest (Base64 Encoded XML)
+ + manifest (Base64 Encoded)
 
 #### Example Decoded application/vnd.tidal.bts Manifest
 ``` yaml
