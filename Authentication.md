@@ -17,7 +17,7 @@ TIDALs Web Flow is reCaptcha v3 secured. Implementing reCaptcha v3 outside the w
 
 ##### Legacy Username&Password
 1. [Login](https://github.com/openTIDAL/docTIDAL/wiki/auth-username-password)
-2. (Optional oAuth2 Migration) [Get the user_auth_token](https://github.com/openTIDAL/docTIDAL/wiki/loginToken) (You can used the previously received sessionId for authorization) and [exchange](https://github.com/openTIDAL/docTIDAL/wiki/auth-token#exchange-user-authenticationtoken-with-token) it with an access_token and refresh_token
+2. (Optional oAuth2 Migration) [Get the user_auth_token](https://github.com/openTIDAL/docTIDAL/wiki/loginToken) (You can used the previously received sessionId for authorization) and [exchange](https://github.com/openTIDAL/docTIDAL/wiki/auth-token#exchange-user-authenticationtoken-with-token) it with an access_token and refresh_token **(Use a MQA-Enabled client_id to enable MQA)**
 
 Authorization across the TIDAL API with sessionId:\
 Url Parameter: \
