@@ -20,12 +20,12 @@
   "audioMode": "STEREO",
   "audioQuality": "LOW",
   "manifestMimeType": "application/vnd.tidal.bts",
-  "manifest": "Base64 Encoded XML"
+  "manifest": "Base64 Encoded"
 }
 ```
 #### Definition
  + manifestMimeType: application/vnd.tidal.bts (DIRECT STREAM)
- + manifest (Base64 Encoded XML)
+ + manifest (Base64 Encoded)
 
 #### Example Decoded vnd.tidal.bts Manifest
 ``` yaml
