@@ -159,3 +159,18 @@
   }
 }
 ```
+### Exchange User-AuthenticationToken With Token
+#### Example Request
+##### Method
+```POST```
+##### Url
+```https://auth.tidal.com/v1/oauth2/token```
+##### Url-Encoded POST Parameter
+```client_id: {client_id}```\
+```user_auth_token: {user_auth_token}```\
+```client_version: {client_version}```\
+```client_unique_key: {client_unique_key}```\
+```grant_type: user_auth_token```\
+```scope: r_usr+w_usr+w_sub```
+##### HTTP Basic Authorization
+```{client_id} : {client_secret}```
