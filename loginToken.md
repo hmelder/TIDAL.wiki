@@ -1,4 +1,5 @@
 ### Get User Auth-Token
+* You can exchange the user_auth_token with an access_token and a refresh_token
 #### Example Request
 ##### Method
 ```GET```
