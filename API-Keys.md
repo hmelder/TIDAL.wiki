@@ -1,5 +1,5 @@
 ##### DRM-Free
-* FireTv (MQA-Enabled, [Legacy Login Enabled](https://github.com/openTIDAL/docTIDAL/wiki/Authentication#legacy-usernamepassword))
+* FireTv (MQA-Disabled, [Legacy Login Enabled](https://github.com/openTIDAL/docTIDAL/wiki/Authentication#legacy-usernamepassword))
   * client_id ```OmDtrzFgyVVL6uW56OnFA2COiabqm```
   * client_secret ```zxen1r3pO0hgtOC7j6twMo9UAqngGrmRiWpV7QC1zJ8=```
 
