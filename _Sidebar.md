@@ -83,6 +83,7 @@
 * [Post Widevine License](404)
 * [Post Streamingprivileges Token](404)
 ##### Authentication
+* [Get AuthToken](loginToken)
 * [Post oAuth Token](auth-token)
 * [Post oAuth Device Authorization](auth-device_authorization)
 * [Login Username & Password (Deprecated)](auth-username-password)
