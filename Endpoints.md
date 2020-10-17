@@ -167,7 +167,7 @@
 
 [```POST oauth2/device_authorization```][+]()
 
-[```GET users/{userId}/loginToken```][+]()
+[```GET users/{userId}/loginToken```][+](loginToken)
 
 [```POST login/username```][+]()
 
