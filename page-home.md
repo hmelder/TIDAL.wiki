@@ -19,13 +19,13 @@
 ```yaml
 {
   "selfLink": null,
-  "id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "id": "xxxxxxxxxxxx",
   "title": "Home",
   "rows": [
     {
       "modules": [
         {
-          "id": "",
+          "id": "xxxxxxxxxxxx",
           "type": "MULTIPLE_TOP_PROMOTIONS",
           "width": 100,
           "title": "",
@@ -34,27 +34,34 @@
           "items": [
             {
             }
-          ]
+            ],
+            "dataApiPath": "pages/data/xxxxxxxxxxxx"
+          },
+          "showTableHeaders": true
         }
       ]
     },
     {
       "modules": [
         {
-          "id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-          "type": "MIXED_TYPES_LIST",
+          "id": "xxxxxxxxxxxx",
+          "type": "ALBUM_LIST",
           "width": 100,
-          "title": "Recently Played",
+          "title": "Suggested New Albums",
           "description": "",
           "preTitle": null,
-          "showMore": null,
+          "showMore": {
+            "title": "View all",
+            "apiPath": "pages/single-module-page/xxxxxxxxxxxx/3/xxxxxxxxxxxx/1"
+          },
           "supportsPaging": true,
-          "quickPlay": true,
+          "quickPlay": false,
           "scroll": "HORIZONTAL",
+          "listFormat": null,
           "pagedList": {
             "limit": 20,
             "offset": 0,
-            "totalNumberOfItems": 20,
+            "totalNumberOfItems": 74,
             "items": [
               {
               }
@@ -65,46 +72,46 @@
     {
       "modules": [
         {
-          "id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-          "type": "TRACK_LIST",
+          "id": "xxxxxxxxxxxx",
+          "type": "PLAYLIST_LIST",
           "width": 100,
-          "title": "Suggested New Tracks",
+          "title": "The Charts",
           "description": "",
           "preTitle": null,
           "showMore": {
             "title": "View all",
-            "apiPath": "pages/single-module-page/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/5/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/1"
+            "apiPath": "pages/single-module-page/xxxxxxxxxxxx/3/xxxxxxxxxxxx/1"
           },
           "supportsPaging": false,
           "quickPlay": false,
-          "listFormat": "COVERS",
           "scroll": "HORIZONTAL",
-          "layout": null,
           "pagedList": {
-            "limit": 5,
+            "limit": 20,
             "offset": 0,
-            "totalNumberOfItems": 405,
+            "totalNumberOfItems": 23,
             "items": [
               {
               }
             ],
+            "dataApiPath": "pages/data/xxxxxxxxxxxx"
           },
-          "showTableHeaders": true
+          "layout": null,
+          "playlistStyle": null
         }
       ]
     },
     {
       "modules": [
         {
-          "id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "id": "xxxxxxxxxxxx",
           "type": "ALBUM_LIST",
           "width": 100,
-          "title": "Suggested New Albums",
+          "title": "Popular Albums",
           "description": "",
           "preTitle": null,
           "showMore": {
             "title": "View all",
-            "apiPath": "pages/single-module-page/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/5/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/1"
+            "apiPath": "pages/single-module-page/xxxxxxxxxxxx/3/xxxxxxxxxxxx/4"
           },
           "supportsPaging": true,
           "quickPlay": false,
@@ -113,52 +120,60 @@
           "pagedList": {
             "limit": 20,
             "offset": 0,
-            "totalNumberOfItems": 131,
-            "items": [
-              {
-              }
-        }
-      ]
-    },
-    {
-      "modules": [
-        {
-          "id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-          "type": "MIX_LIST",
-          "width": 100,
-          "title": "Producers & Songwriters",
-          "description": "Discover who's behind the music you listen to",
-          "preTitle": null,
-          "showMore": {
-            "title": "View all",
-            "apiPath": "pages/single-module-page/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/5/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/1"
-          },
-          "supportsPaging": false,
-          "quickPlay": false,
-          "scroll": "HORIZONTAL",
-          "listFormat": null,
-          "pagedList": {
-            "limit": 30,
-            "offset": 0,
             "totalNumberOfItems": 20,
             "items": [
               {
               }
+            ],
+            "dataApiPath": "pages/data/xxxxxxxxxxxx"
+          },
+          "header": null,
+          "layout": null
         }
       ]
     },
     {
       "modules": [
         {
-          "id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
-          "type": "ALBUM_LIST",
+          "id": "xxxxxxxxxxxx",
+          "type": "PLAYLIST_LIST",
           "width": 100,
-          "title": "Master Quality Authenticated Albums",
+          "title": "Party",
           "description": "",
           "preTitle": null,
           "showMore": {
             "title": "View all",
-            "apiPath": "pages/single-module-page/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/5/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/3"
+            "apiPath": "pages/single-module-page/xxxxxxxxxxxx/3/xxxxxxxxxxxx/1"
+          },
+          "supportsPaging": false,
+          "quickPlay": false,
+          "scroll": "HORIZONTAL",
+          "pagedList": {
+            "limit": 15,
+            "offset": 0,
+            "totalNumberOfItems": 16,
+            "items": [
+              {
+              }
+            ],
+            "dataApiPath": "pages/data/xxxxxxxxxxxx"
+          },
+          "showTableHeaders": false
+        }
+      ]
+    },
+    {
+      "modules": [
+        {
+          "id": "xxxxxxxxxxxx",
+          "type": "ALBUM_LIST",
+          "width": 100,
+          "title": "Staff Picks: Albums",
+          "description": "",
+          "preTitle": null,
+          "showMore": {
+            "title": "View all",
+            "apiPath": "pages/single-module-page/xxxxxxxxxxxx/3/xxxxxxxxxxxx/1"
           },
           "supportsPaging": false,
           "quickPlay": false,
@@ -167,12 +182,49 @@
           "pagedList": {
             "limit": 15,
             "offset": 0,
-            "totalNumberOfItems": 480,
+            "totalNumberOfItems": 344,
             "items": [
               {
               }
+            ],
+            "dataApiPath": "pages/data/xxxxxxxxxxxx"
+          },
+          "header": null,
+          "layout": null
         }
       ]
-    }     
+    },
+    {
+      "modules": [
+        {
+          "id": "xxxxxxxxxxxxxxxxxxxxxxxxx",
+          "type": "PLAYLIST_LIST",
+          "width": 100,
+          "title": "Podcasts",
+          "description": "",
+          "preTitle": null,
+          "showMore": {
+            "title": "View all",
+            "apiPath": "pages/single-module-page/xxxxxxxxxxxx/3/xxx/1"
+          },
+          "supportsPaging": true,
+          "quickPlay": false,
+          "scroll": "HORIZONTAL",
+          "pagedList": {
+            "limit": 20,
+            "offset": 0,
+            "totalNumberOfItems": 23,
+            "items": [
+              {
+              }
+            ],
+            "dataApiPath": "pages/data/xxxxxxxxxxxx"
+          },
+          "layout": null,
+          "playlistStyle": null
+        }
+      ]
+    }
+  ]
 }
 ```
