@@ -79,6 +79,10 @@
 * [Get Page Videos](page-videos)
 * [Get Page Mix](page-mix)
 * [Get Page MyMixes](page-mymixes)
+##### Search
+* [Search All](search)
+* [Search All](search)
+* [Search All](search)
 ##### Widevine
 * [Post Widevine License](404)
 * [Post Streamingprivileges Token](404)
