@@ -81,8 +81,8 @@
 * [Get Page MyMixes](page-mymixes)
 ##### Search
 * [Search All](search)
-* [Search All](search)
-* [Search All](search)
+* [Search Artists](search)
+* [Search Albums](search)
 ##### Widevine
 * [Post Widevine License](404)
 * [Post Streamingprivileges Token](404)
