@@ -7,8 +7,7 @@
 ```limit=100``` (Item Limit)\
 ```offset=10``` (Item Offset)
 ##### Header
-```authorization: Bearer {access_token}```or\
-```x-tidal-token: {client_id}``` (No Authentication Needed)
+```authorization: Bearer {access_token}```
 #### Example Response
 
 ``` yaml
