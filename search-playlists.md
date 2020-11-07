@@ -2,7 +2,7 @@
 ##### Method
 ```GET```
 ##### Url
-```https://api.tidal.com/v1/search/videos?countryCode={country}&query={query}```
+```https://api.tidal.com/v1/search/playlists?countryCode={country}&query={query}```
 ##### Header
 ```authorization: Bearer {access_token}```or\
 ```x-tidal-token: {client_id}``` (No Authentication Needed)
