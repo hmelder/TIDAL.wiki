@@ -86,6 +86,10 @@
 * [Search Tracks](search-tracks)
 * [Search Videos](search-videos)
 * [Search Playlists](search-playlists)
+##### Feed
+* [Get Activity Feed](feed-activities)
+* [Put Activity Feed Seen](feed-activities-seen)
+* [Get Activity Feed Unseen](feed-activities-unseen)
 ##### Widevine
 * [Post Widevine License](404)
 * [Post Streamingprivileges Token](404)
