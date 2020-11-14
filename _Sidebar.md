@@ -46,6 +46,7 @@
 * [Get Mixes Items](mix-items)
 ##### User
 * [Get User](user)
+* [Get User Subscription](user-subscription)
 * [Get User Clients](user-clients)
 * [Get User HandOverToken](404)
 * [Get User Favorite Ids](user-ids)
