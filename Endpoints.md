@@ -158,20 +158,22 @@
 [```GET search/videos```][+](search-videos)
 ###### Widevine
 
-[```POST drm/licenses/widevine```][+]()
+[```POST drm/licenses/widevine```][+](404)
 
-[```POST streamingprivileges/tokens```][+]()
+[```POST streamingprivileges/tokens```][+](404)
 
 ###### Authentication
-[```POST oauth2/token```][+]()
+[```POST oauth2/token```][+](auth-token)
 
-[```GET authorize```][+]()
+[```GET authorize```][+](404)
 
-[```POST oauth2/device_authorization```][+]()
+[```POST oauth2/device_authorization```][+](auth-device_authorization)
 
 [```GET users/{userId}/loginToken```][+](loginToken)
 
-[```POST login/username```][+]()
+[```POST login/username```][+](auth-username-password)
+
+[```POST logout```][+](log-out)
 
 ###### Miscellaneous
-[```GET country```][+]()
+[```GET country```][+](404)
