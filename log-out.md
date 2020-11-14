@@ -9,4 +9,4 @@
 ```authorization: Bearer {access_token}```
 #### Example Response
 
-```200 No Error```
+```204 No Content```
