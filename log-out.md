@@ -2,9 +2,9 @@
 ##### Method
 ```POST```
 ##### Url
-```https://auth.tidal.com/v1/logout```
+```https://api.tidal.com/v1/logout```
 ##### Url-Encoded POST Parameter
-```hasBackendIssues={bool}```
+```backendHasIssues={bool}```
 ##### Header
 ```authorization: Bearer {access_token}```
 #### Example Response
