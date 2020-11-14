@@ -8,7 +8,7 @@
 #### Example Response
 ``` yaml
 {
-  "validUntil": "2020-11-28T17:28:02.333+0000",
+  "validUntil": "1920-11-28T17:28:02.333+0000",
   "status": "ACTIVE",
   "subscription": {
     "type": "HIFI",
