@@ -6,6 +6,4 @@
 ##### Header
 ```authorization: Bearer {access_token}```
 #### Example Response
-```
-HTTP 200 No Error
-```
+```200 No Error```
