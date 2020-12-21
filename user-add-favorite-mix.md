@@ -15,10 +15,10 @@
 
 ``` yaml
 {
-    "deletedItems": [
+    "addedItems": [
         "xxxxxxxxxxxxxxxxxx"
     ],
-    "itemsNotRemoved": [],
+    "itemsNotAdded": [],
     "lastModifiedAt": "2020-12-21T11:28:56.472365Z"
 }
 ````
