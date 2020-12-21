@@ -71,6 +71,7 @@
 * [Add User Favorite Playlists](user-add-favorite-playlist)
 * [Add User Favorite Tracks](user-add-favorite-track)
 * [Add User Favorite Videos](user-add-favorite-video)
+* [Add User Favorite Mixes] (user-add-favorite-mix)
 * [Add User Offline Album](404)
 * [Add User Offline Playlist](404)
 * [Update User Image](user-image-update)
