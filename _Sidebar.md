@@ -49,6 +49,7 @@
 * [Get User Subscription](user-subscription)
 * [Get User Clients](user-clients)
 * [Get User HandOverToken](404)
+
 * [Get User Favorite Ids](user-ids)
 * [Get User Favorite Albums](user-favorite-albums)
 * [Get User Favorite Artists](user-favorite-artists)
@@ -56,8 +57,11 @@
 * [Get User Favorite Tracks](user-favorite-tracks)
 * [Get User Favorite Videos](user-favorite-videos)
 * [Get User Favorite Playlists](user-favorite-playlists)
+* [Get User Favorite Mixes](user-favorite-mixes)
+
 * [Get User Offline Albums](user-offline-albums)
 * [Get User Offline Playlists](user-offline-playlists)
+
 * [Delete User Offline All](user-delete-offline-all)
 * [Delete User Offline Album](user-delete-offline-album)
 * [Delete User Offline Playlist](user-delete-offline-playlist)
@@ -66,6 +70,8 @@
 * [Delete User Favorite Playlists](user-delete-favorite-playlist)
 * [Delete User Favorite Tracks](user-delete-favorite-track)
 * [Delete User Favorite Videos](user-delete-favorite-video)
+* [Delete User Favorite Mixes](user-delete-favorite-mix)
+
 * [Add User Favorite Album](user-add-favorite-album)
 * [Add User Favorite Artists](user-add-favorite-artist)
 * [Add User Favorite Playlists](user-add-favorite-playlist)
@@ -74,6 +80,7 @@
 * [Add User Favorite Mixes](user-add-favorite-mix)
 * [Add User Offline Album](404)
 * [Add User Offline Playlist](404)
+
 * [Update User Image](user-image-update)
 ##### Pages
 * [Get Page Home](page-home)
