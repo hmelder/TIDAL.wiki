@@ -1,5 +1,5 @@
 #### Example Request
-* Adding more than one track is possible by separating trackIds: ```{track_id},{track_id}```
+* Adding more than one track is possible by separating itemIds: ```{track_id},{track_id}```
 * To prevent corruption you need to extract the eTag Value from the Get Playlist Header
 ##### Method
 ```POST```
@@ -10,7 +10,7 @@
 ```SKIP```\
 ```ADD```
 ##### Url-Encoded POST Parameter
-```trackIds: {track_id}```\
+```itemIds: {track_id}```\
 ```onArtifactNotFound: FAIL```\
 ```onDupes: {enum}```
 ##### Header
